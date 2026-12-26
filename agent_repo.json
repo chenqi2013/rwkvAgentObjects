@@ -1,8 +1,16 @@
 [
   {
+    "projectName": "RWKV-SearchReader",
+    "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
+    "lastUpdated": "2026-12-26T06:13:24Z",
+    "stars": 2,
+    "forks": 1,
+    "watchers": 0
+  },
+  {
     "projectName": "ai00-x-client",
     "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-25T09:19:41Z",
+    "lastUpdated": "2026-12-25T16:27:19Z",
     "stars": 5,
     "forks": 2,
     "watchers": 0
@@ -12,14 +20,6 @@
     "repositoryUrl": "https://github.com/Vaniell0/noesis",
     "lastUpdated": "2026-11-28T16:34:36Z",
     "stars": 4,
-    "forks": 1,
-    "watchers": 0
-  },
-  {
-    "projectName": "RWKV-SearchReader",
-    "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
-    "lastUpdated": "2026-11-19T04:03:34Z",
-    "stars": 2,
     "forks": 1,
     "watchers": 0
   },
