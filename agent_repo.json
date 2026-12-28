@@ -1,17 +1,17 @@
 [
   {
-    "projectName": "RWKV-SearchReader",
-    "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
-    "lastUpdated": "2026-12-26T10:53:02Z",
-    "stars": 2,
-    "forks": 1,
+    "projectName": "ai00-x-client",
+    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
+    "lastUpdated": "2026-12-28T11:22:10Z",
+    "stars": 5,
+    "forks": 2,
     "watchers": 0
   },
   {
-    "projectName": "ai00-x-client",
-    "repositoryUrl": "https://github.com/cgisky1980/ai00-x-client",
-    "lastUpdated": "2026-12-25T16:27:19Z",
-    "stars": 5,
+    "projectName": "RWKV-SearchReader",
+    "repositoryUrl": "https://github.com/w1c2j3/RWKV-SearchReader",
+    "lastUpdated": "2026-12-28T04:00:30Z",
+    "stars": 3,
     "forks": 2,
     "watchers": 0
   },
@@ -36,7 +36,7 @@
     "repositoryUrl": "https://github.com/rwkv-rs/RWKV-LH",
     "lastUpdated": "2026-11-03T05:31:55Z",
     "stars": 4,
-    "forks": 0,
+    "forks": 1,
     "watchers": 0
   },
   {
@@ -76,7 +76,7 @@
     "repositoryUrl": "https://github.com/rwkv-rs/RWKV-Scout",
     "lastUpdated": "2026-08-21T15:18:08Z",
     "stars": 2,
-    "forks": 0,
+    "forks": 1,
     "watchers": 0
   },
   {
